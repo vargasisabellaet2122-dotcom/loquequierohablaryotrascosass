@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Poemas 🥀</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      background: #121212;
+      color: #e6e6e6;
+      font-family: 'Georgia', serif;
+    }
+    header {
+      background: #1f1f1f;
+      padding: 2rem 0;
+      text-align: center;
+      color: #ff4d6d;
+      border-bottom: 2px solid #ff4d6d;
+    }
+    .poem-card {
+      background: #1c1c1c;
+      border: 1px solid #333;
+      transition: transform .2s;
+      color: #e6e6e6;
+    }
+    .poem-card:hover {
+      transform: scale(1.05);
+      border-color: #ff4d6d;
+    }
+    .btn-dark-custom {
+      background: #ff4d6d;
+      border: none;
+    }
+    .btn-dark-custom:hover {
+      background: #ff3355;
+    }
+    .modal-content {
+      background: #1c1c1c;
+      color: #e6e6e6;
+      border: 1px solid #444;
+    }
+    .modal-header {
+      border-bottom: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>🥀 Mis Poemas para Ti 🥀</h1>
+    <p>Un reflejo de lo que sentí y lo que aún late...</p>
+  </header>
+
+  <!-- Contenedor de tarjetas -->
+  <div class="container mt-5">
+    <div class="row g-4">
+
+      <!-- Poema 1 -->
+      <div class="col-md-4">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">1. Entre la espera y el olvido</h5>
+            <p class="card-text">Un corazón en la cuerda floja, entre la esperanza y el abandono...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#poema1">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poema 2 -->
+      <div class="col-md-4">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">2. Odio seguir atrapada</h5>
+            <p class="card-text">Pensamientos que asfixian, recuerdos que pesan como ceniza...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#poema2">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poema 3 -->
+      <div class="col-md-4">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">3. Pienso, repaso, repito</h5>
+            <p class="card-text">Dar vueltas a lo inevitable, buscando reescribir lo roto...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#poema3">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poema 4 -->
+      <div class="col-md-6">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">4. A veces sueño con el recuerdo</h5>
+            <p class="card-text">Un pasado que duele, un deseo de construir un presente distinto...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#poema4">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Poema 5 -->
+      <div class="col-md-6">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">5. Llegaste como un destello</h5>
+            <p class="card-text">Un encuentro inesperado que encendió todo sin pedir permiso...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#poema5">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Carta para Val -->
+      <div class="col-md-12">
+        <div class="card poem-card shadow-sm h-100">
+          <div class="card-body">
+            <h5 class="card-title">Carta para Val</h5>
+            <p class="card-text">Todo lo que necesito aclarar...</p>
+            <button class="btn btn-dark-custom" data-bs-toggle="modal" data-bs-target="#cartaVal">Leer completo</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Modales de los poemas -->
+  <div class="modal fade" id="poema1" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">1. Entre la espera y el olvido</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+A veces creo que tus ojos
+ya miran otro cielo,
+que tu risa se enreda en otra voz
+y tu piel guarda huellas que no son mías.
+
+Yo, aquí,
+con las manos llenas de preguntas,
+queriendo descifrar tu silencio
+como quien busca señales en las estrellas.
+
+¿Debo esperar la nueva versión de nosotras,
+con cicatrices que sepan perdonar,
+o soltar la cuerda que me ata a tu sombra
+y dejar que el viento borre tu nombre?
+
+Mi corazón camina la cuerda floja
+entre la esperanza y el abandono,
+deseando ser valiente para cualquiera de los dos.
+
+Porque no sé si al final
+la felicidad vendrá de tu regreso…
+o de aprender a vivir sin ti.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="poema2" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">2. Odio seguir atrapada</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+Odio seguir atrapada
+en esta cárcel invisible,
+donde mis pensamientos se enredan
+como raíces que ahogan al árbol que sostienen
+
+Los recuerdos caen sobre mí
+como lluvias de ceniza,
+a veces me queman,
+como si una bola de fuego intentara atravesar mi pecho,
+otras veces me envuelven
+con el tibio espejismo de lo que podría haber sido.
+
+Pienso,
+repito,
+desarmo y vuelvo a armar
+como si al descifrar cada palabra perdida
+pudiera encontrar la llave que nadie me entrega.
+Como si el consuelo de mi propia mente
+bastara para callar el grito que no se extingue.
+
+Y en este encierro me pregunto:
+¿soy yo la llama que me consume
+o la ceniza que flota sin rumbo?
+¿soy yo quien recuerda,
+o es el recuerdo quien me habita como un huésped eterno?
+
+Lloro,
+y el llanto se convierte en río subterráneo,
+un río que no libera,
+sino que me arrastra a pasados imposibles,
+a futuros que se quiebran
+como espejos en la penumbra.
+
+Hay días en que mis pensamientos me asfixian,
+me muerden con la furia de mil bocas invisibles,
+y otros en los que me acarician,
+como manos que prometen un refugio
+pero se desvanecen al tocarlas.
+
+Y sigo aquí,
+repensando, reinventando, reviviendo,
+como si en este laberinto de humo
+hubiera una respuesta escondida,
+como si en el peso de lo que duele
+se escondiera la promesa
+de lo que todavía late.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="poema3" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">3. Pienso, repaso, repito</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+Pienso, repaso, repito cada paso,
+sobre todo esos que pude haber ahorrado,
+esas palabras que no debí lanzar,
+esas miradas que no supieron sostenerte.
+
+Camino sobre huellas que ya no llevan a vos,
+y aun así las sigo, como quien busca respuestas
+en un suelo que ya no quiere mis pisadas.
+
+Me pregunto, una y otra vez,
+si no hacerlo, si callar, si elegir otro gesto,
+hubiera cambiado algo,
+o si el final estaba escrito
+desde antes de que empezáramos a caer.
+
+Quizás no fue lo que hice,
+quizás nunca se trató de eso.
+Tal vez simplemente no querés
+que esté en tu vida,
+y todo este esfuerzo es solo
+una forma lenta de aceptar tu silencio.
+
+Y aun así, aquí estoy,
+dándole vueltas a lo inevitable,
+como si pensar distinto
+pudiera reescribir lo que ya se rompió.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="poema4" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">4. A veces sueño con el recuerdo</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+Aveces sueño con el recuerdo,
+con lo que fuimos,
+con esa versión de nosotros
+donde mis ojos brillaban solo con verte.
+
+Recuerdo la felicidad simple,
+la risa que surgía sin esfuerzo,
+la calma que dejaba tu presencia.
+
+Pero despierto…
+y entonces llega la otra parte:
+la falta de entendimiento,
+las palabras que nunca dijimos,
+los silencios que se hicieron muros,
+las pequeñas grietas que se volvieron abismos.
+
+No sé si fue la comunicación,
+o lo que nos faltó sin saber nombrarlo,
+pero terminamos hiriéndonos
+mientras queríamos cuidarnos.
+
+Hoy pienso que daría mucho por mejorar,
+por aprender a escuchar,
+a decir lo que duele sin destruir,
+a entenderte más allá de mis propias sombras.
+
+Porque más que volver al pasado,
+me encantaría construir un presente
+donde el amor no sea un recuerdo que duele,
+sino un espacio donde ambas
+volvamos a brillar.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="poema5" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">5. Llegaste como un destello</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+Llegaste como un destello en medio del gris,
+sin anunciarte,
+como si el universo hubiera decidido
+poner tus huellas en mi ruta extraviada.
+
+Yo no buscaba nada,
+ni siquiera sabía que faltaba algo,
+y sin embargo,
+en ese primer instante
+algo se encendió sin pedir permiso.
+
+Era una conexión que no entendía,
+como si ya supiera tu voz antes de escucharla,
+como si tu risa tuviera el eco
+de algo que siempre había esperado.
+
+De pronto quería saberlo todo:
+tus horas, tus sueños,
+las grietas que nadie miraba,
+las constelaciones que te sostenían.
+
+Soñaba con abrazarte incluso en el silencio,
+aspiraba a ser refugio,
+a cuidar cada pedazo de tu fragilidad,
+a amar sin medida,
+como quien encuentra un tesoro en lo cotidiano.
+
+Quería hacerte sentir especial,
+como si el mundo entero
+se inclinara solo para verte sonreír,
+como si tu existencia
+fuera el conjuro más puro
+que alguna vez pronuncio mi vida.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal de la carta -->
+  <div class="modal fade" id="cartaVal" tabindex="-1">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Carta para Val</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <pre style="white-space: pre-wrap;">
+Hola Val
+
+Hay algo que necesito decirte, porque llevo tiempo dándole vueltas y no encuentro respuestas. Por parte de Coco me enteré de cosas que me dolieron mucho que hablaste mal de mí, que pocos días después de haber terminado conmigo empezaste a seguirla, a hablarle, a juntarte con ella, e incluso que intentaste algo más con ella. Eso me hizo pensar si de verdad significó algo lo que tuvimos.
+
+Además, Coco me dijo que le diste una razón diferente de por qué terminamos. A mí me dijiste que era por tus papás, y a ella que era porque sentías que no éramos compatibles. Ya no sé qué creer. Me la paso repasando todo lo que hice y preguntándome si de verdad fui tan mala en la relación. Por más que no recuerdo todo lo que supuestamente dijiste de mí porque lo borré de mi cabeza de lo mal que me hizo sentir creo que no fui tan mala. Siento que siempre intenté dar lo mejor de mí, hacerte sentir especial, como que eras la única mujer que quería en mi vida.
+
+Tampoco entiendo por qué piensas que hablo mal de ti, cuando es todo lo contrario siempre que alguien me dice algo de ti, lo que hago es defenderte. No sé de dónde salió esa idea de que yo hablo mal de ti o que te odio, porque no es así. Y sinceramente, por lo que habíamos hablado, no entiendo por qué parece que me odias tanto.
+
+Quiero aclararte también que yo no tenía idea de que Coco era tu ex hasta un día antes de que ella misma sin yo saber te lo dijera a vos. Yo empecé a acercarme a una nueva persona porque, por lo que tú subías a tu canal, a veces parecía que ya habías seguido adelante con alguien más, y yo me sentía estúpida por seguir esperándote… porque la verdad es esa yo te seguía y sigo esperando.
+
+Perdón si soy pesada o parezco obsesionada, como dijiste. Pero sigo enamorada de vos y necesito respuestas ahre.
+          </pre>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
